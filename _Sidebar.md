@@ -1,5 +1,4 @@
 - [[Introduction]]
-  - [[Introduction#Decay equation solution]]
 - [[Implementation]]
 - [[Results]]
 - [[Conclusion]]
