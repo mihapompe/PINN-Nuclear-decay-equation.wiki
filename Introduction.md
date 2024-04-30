@@ -1,4 +1,3 @@
-# Introduction
 Nuclear waste comprises up to thousands of different nuclides, whose concentrations constantly change due to nuclear reactions. For purposes of safe nuclear waste disposal it is important to know how these concentrations change over time, so that we can avoid e.g. overheating the waste. Fast and accurate knowledge of concentrations is also needed in simulations of nuclear cores. The goal of this project is to develop and evaluate a novel method for calculating the time evolution of concentrations.
 
 The time evolution of the nuclide concentration is governed by the decay equation, given some initial conditions:
