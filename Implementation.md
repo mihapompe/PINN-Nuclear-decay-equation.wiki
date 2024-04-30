@@ -1,5 +1,3 @@
-# Implementation
-
 ## Loss function and performance metrics
 Our goal is to create a network that takes as an input time $`t`$ and returns the concentration of nuclides at that time $`\mathbf{N}(t) \in \mathbb{R}^n`$, such that the solution satisfies the differential equation and initial conditions. This will be enforced by the two terms in the loss function:
 ```math
