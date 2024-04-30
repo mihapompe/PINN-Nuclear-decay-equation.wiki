@@ -1,4 +1,0 @@
-- [[Introduction]]
-- [[Implementation]]
-- [[Results]]
-- [[Conclusion]]
